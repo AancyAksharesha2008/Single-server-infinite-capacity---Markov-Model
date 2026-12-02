@@ -27,6 +27,9 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 
 ## Output :
 <img width="468" height="136" alt="image" src="https://github.com/user-attachments/assets/b09166a6-b78f-4e1a-91e9-23ac1af7c59f" />
+
+
 ## Result :
+
 The average number of material in the sysytem and in the conveyor and waiting time are successfully 
 found. 
